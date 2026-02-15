@@ -1,0 +1,8 @@
+D:\SleepingPills\SleepingPills\bin\Debug\SleepingPills.dll
+D:\SleepingPills\SleepingPills\bin\Debug\SleepingPills.pdb
+D:\SleepingPills\SleepingPills\obj\Debug\SleepingPills.csproj.AssemblyReference.cache
+D:\SleepingPills\SleepingPills\obj\Debug\SleepingPills.csproj.CoreCompileInputs.cache
+D:\SleepingPills\SleepingPills\obj\Debug\SleepingPills.dll
+D:\SleepingPills\SleepingPills\obj\Debug\SleepingPills.pdb
+D:\steam\steamapps\common\My Winter Car\Mods\SleepingPills.dll
+D:\steam\steamapps\common\My Winter Car\Mods\SleepingPills.pdb
